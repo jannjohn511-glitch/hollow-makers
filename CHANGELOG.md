@@ -4,3 +4,4 @@
 - 2026-07-06: document deployment steps
 - 2026-07-07: add collection config
 - 2026-07-07: document deployment steps
+- 2026-07-07: wire up wallet connect
