@@ -7,3 +7,4 @@
 - 2026-07-07: wire up wallet connect
 - 2026-07-09: add security notes
 - 2026-07-09: style landing page
+- 2026-07-09: tweak gas limits in config
