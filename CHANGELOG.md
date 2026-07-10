@@ -9,3 +9,4 @@
 - 2026-07-09: style landing page
 - 2026-07-09: tweak gas limits in config
 - 2026-07-10: add frontend skeleton
+- 2026-07-10: add frontend skeleton
