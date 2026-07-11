@@ -11,3 +11,4 @@
 - 2026-07-10: add frontend skeleton
 - 2026-07-10: add frontend skeleton
 - 2026-07-11: add opensea metadata fields
+- 2026-07-11: add whitelist merkle verification
